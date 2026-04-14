@@ -1,0 +1,5 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='512' height='512' viewBox='0 0 512 512'>
+  <rect width='512' height='512' rx='80' fill='%230a0a0f'/>
+  <text x='256' y='340' font-size='240' text-anchor='middle' font-family='serif'>🎩</text>
+  <text x='256' y='450' font-size='72' text-anchor='middle' fill='%23c9a227' font-family='Arial' font-weight='900' letter-spacing='20'>SPC</text>
+</svg>

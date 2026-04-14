@@ -1,0 +1,11 @@
+{
+  "firebase_url": "https://TU-PROYECTO-default-rtdb.firebaseio.com",
+  "poll_interval": 1.5,
+  "serial_port": "",
+  "serial_baud": 115200,
+  "esp32_ip": "",
+  "esp32_port": 4210,
+  "mode": "serial",
+  "log_level": "INFO",
+  "watchdog_timeout": 30
+}
